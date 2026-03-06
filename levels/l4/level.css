@@ -1,0 +1,10 @@
+body{
+	background:#000;
+	text-align:center;
+	font-family:consolas;
+}
+#canvas{
+	border:solid #fff 5px;
+	width:95vw;
+	height:95vh;
+}

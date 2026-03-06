@@ -1,0 +1,1 @@
+setInterval(function(){timy.hp-=1},100);

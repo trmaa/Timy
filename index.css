@@ -1,0 +1,46 @@
+body{
+	background:#000;
+	text-align:center;
+	font-family:consolas;
+	color:#fff;
+}
+h1{
+	font-size:100px;
+	margin:0;
+}
+.p{
+ 	display:inline-block;
+}
+p{
+	display:inline-block;
+}
+video{
+	border:solid #fff 5px;
+	width:61vw;
+	height:34vw; 
+}
+footer{
+	transition:500ms;
+	float:bottom;
+	width:99vw;
+	height:10vh;
+}
+footer:hover{
+	background:#0f0;
+	color:#000;
+}
+button{
+	background:#000;
+	color:#fff;
+	font-family:consolas;
+	font-size:25px;
+	transition:500ms;
+	float:bottom;
+	width:99vw;
+	height:10vh;
+	border:none;
+}
+button:hover{
+	background:#f0f;
+	color:#000;
+}
