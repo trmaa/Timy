@@ -9,6 +9,8 @@ He needs to survive throug 100 levels in that hell to finaly die and be free.
 
 Good luck!
 
+![](screenshot.png)
+
 ### btw:
 
 Do not try to contribute, the code is a mess. I fixeded it just enough to be
